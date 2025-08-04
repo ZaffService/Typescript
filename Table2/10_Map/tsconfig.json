@@ -1,0 +1,13 @@
+{
+    "compilerOptions": { 
+        "outDir": "dist",
+        "target": "es6",
+        "rootDir": "src",
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true,
+        "noEmitOnError": true,
+        "strict": true
+    },
+
+   
+}

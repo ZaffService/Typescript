@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+
+    "include": ["src/**/*"], //Spécifie les fichiers ou dossiers à inclure pour la compilation.
+    "files": ["src/index.ts", "src/util.ts"], //Liste explicite des fichiers à compiler.
+    "rootDir": "src", //Spécifie le dossier racine des sources TypeScript.
+    "removeComments": true, //Permet de supprimer les commentaires dans les fichiers JavaScript générés.
+    "noEmitOnError": true //Empêche la génération des fichiers .js si des erreurs de compilation sont détectées.
+
+  }
+}
